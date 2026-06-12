@@ -1,0 +1,5 @@
+.idea/*
+*pycache*
+dist/*
+.venv/*
+src/mongo_secure.egg-info/*
