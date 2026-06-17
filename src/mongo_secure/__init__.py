@@ -6,5 +6,7 @@ from .sanitizer import (
 
 
 __all__ = [
-
+    sanitize,
+    replace_blocked_mongo_operators,
+    MONGO_OPERATOR_REPLACEMENTS
 ]
