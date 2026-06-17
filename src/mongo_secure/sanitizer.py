@@ -198,28 +198,28 @@ MONGO_OPERATOR_REPLACEMENTS = {
     "$getField",
     "$mergeObjects",
     "$bsonSize",
-    "$changeStream"
-    "$changeStreamSplitLargeEvent"
-    "$currentOp"
-    "$vectorSearch"
-    "$shardedDataDistribution"
-    "$scoreFusion"
-    "$avg"
-    "$sum"
-    "$median"
-    "$percentile"
-    "$stdDevPop"
-    "$stdDevSamp"
-    "$bottom"
-    "$bottomN"
-    "$top"
-    "$topN"
-    "$covariancePop"
-    "$covarianceSamp"
-    "$createObjectId"
-    "$hash"
-    "$hexHash"
-    "$[<identifier>]"
+    "$changeStream",
+    "$changeStreamSplitLargeEvent",
+    "$currentOp",
+    "$vectorSearch",
+    "$shardedDataDistribution",
+    "$scoreFusion",
+    "$avg",
+    "$sum",
+    "$median",
+    "$percentile",
+    "$stdDevPop",
+    "$stdDevSamp",
+    "$bottom",
+    "$bottomN",
+    "$top",
+    "$topN",
+    "$covariancePop",
+    "$covarianceSamp",
+    "$createObjectId",
+    "$hash",
+    "$hexHash",
+    "$[<identifier>]",
 }
 
 
